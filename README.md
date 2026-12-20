@@ -1,6 +1,6 @@
 # Agent Skills
 
-28 agent skills for Claude Code, shipped as one installable plugin. Deep codebase review across thirteen dimensions, multi-agent PR review and fix loops, and the tooling to write more skills.
+30 agent skills for Claude Code, shipped as one installable plugin. Deep codebase review across thirteen dimensions, multi-agent PR review and fix loops, and the tooling to write more skills.
 
 Skills are self-contained folders of instructions, scripts, and reference docs that Claude loads on demand, either because you typed the name or because what you asked for matched the skill's triggers.
 
@@ -35,8 +35,8 @@ Not sure which one you want? Run `/which-skill` and describe your situation. It 
 
 Every skill is one of two kinds, and the distinction matters:
 
-- **User-invoked** (26 of 28): reachable only when **you type the name**. Everything that deletes, rewrites, commits, publishes, or spends a lot of tokens is user-invoked, so Claude cannot start it on a hunch.
-- **Model-invoked** (2 of 28): Claude can reach for these on its own when what you asked for matches.
+- **User-invoked** (27 of 30): reachable only when **you type the name**. Everything that deletes, rewrites, commits, publishes, or spends a lot of tokens is user-invoked, so Claude cannot start it on a hunch.
+- **Model-invoked** (3 of 30): Claude can reach for these on its own when what you asked for matches.
 
 See [.agents/invocation.md](.agents/invocation.md) for the rules, and [ADR 0002](.agents/adr/0002-bucket-folders-and-the-promoted-set.md) for why the repo is laid out in buckets.
 
@@ -100,6 +100,8 @@ General workflow tools, not code-specific. ([bucket README](skills/productivity/
 | Skill | Invocation | What it does |
 |---|---|---|
 | [`humanizer`](skills/productivity/humanizer/SKILL.md) | model | Rewrite AI-sounding text so it reads like the writer without changing what it says. 26 tells from Wikipedia's "Signs of AI writing", graded by strength. |
+| [`deepen`](skills/productivity/deepen/SKILL.md) | model | Rewrite a prompt into a deeper version of the same task: what a top professional would add, the raw material, methods and tools, and outside proof it's right. |
+| [`fresh-eyes`](skills/productivity/fresh-eyes/SKILL.md) | user | 5 independent agents, 1 aspect each, then a judge who checks every finding against the evidence and delivers the finished review, research or change. |
 
 ### Meta
 

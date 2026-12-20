@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deepen"
+  short_description: "Rewrite a task deeper, not bigger"
+  default_prompt: "Use $deepen to rewrite this prompt the way a top professional would do the task."
