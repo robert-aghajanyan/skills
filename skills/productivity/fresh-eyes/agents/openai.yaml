@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fresh Eyes"
+  short_description: "5 independent agents, then a judge"
+policy:
+  allow_implicit_invocation: false

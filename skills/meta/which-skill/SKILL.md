@@ -82,8 +82,13 @@ Nothing here yet. See the last flow below.
 
 General workflow tools, not code-specific.
 
+**User-invoked**
+
+- `fresh-eyes`: 5 independent agents, 1 aspect each, then a judge who checks every finding against the evidence and delivers the finished review, research or change.
+
 **Model-invoked**
 
+- `deepen`: Rewrite a prompt into a deeper version of the same task: what a top professional would add, the raw material, methods and tools, and outside proof it's right.
 - `humanizer`: Rewrite AI-sounding text so it reads like the writer without changing what it says. Numbered tells, strongest first.
 
 ### Meta
@@ -106,6 +111,8 @@ Skills for building skills and navigating this repo.
 - **"I'm about to ship and I'm nervous."** `production-readiness-gate`, last.
 - **"This file is 3000 lines."** `decompose` for one file. `codebase-decomposition` for a repo-wide pass.
 - **"This draft sounds like a chatbot wrote it."** `humanizer`.
+- **"This prompt or result feels shallow."** `deepen`, then run the prompt it writes.
+- **"I want fresh eyes: independent agents, then a real judgement."** `fresh-eyes`, for any subject. For a PR, `team-review`.
 - **"I want a second opinion from a different model."** `codex-collab`.
 - **"I have an idea to harden, a bug to chase, or a session to hand off."** Not this plugin. Point the user at Matt Pocock's skills (`mattpocock-skills` plugin): grilling, specs, tickets, TDD, debugging, prototypes and handoffs.
 

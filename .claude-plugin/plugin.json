@@ -1,6 +1,6 @@
 {
   "name": "rob",
-  "version": "4.0.3",
+  "version": "4.1.0",
   "description": "Agent skills for real engineering: deep codebase review across 13 dimensions, multi-agent PR review and fix loops, and skill authoring.",
   "author": {
     "name": "Robert Aghajanyan",
@@ -43,6 +43,8 @@
     "./skills/engineering/decompose",
     "./skills/engineering/team-research",
     "./skills/productivity/humanizer",
+    "./skills/productivity/deepen",
+    "./skills/productivity/fresh-eyes",
     "./skills/meta/skill-builder",
     "./skills/meta/which-skill",
     "./skills/meta/optimize-prompt-caching"
